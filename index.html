@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peak Leads</title>
+<meta name="claude:search" content="A one-page website for a Facebook and Instagram ads agency that serves owner-run local businesses. It has a hero photo of red rocks and a snowy mountain under a teal tint, with pine green, sandstone and warm sand colors carried through the page, a list of the industries served including real estate agents, a three-step process and a contact form. Similar to a small marketing agency landing page.">
+<meta name="description" content="Peak Leads runs Facebook and Instagram ads for owner-run local businesses: real estate agents, veterinary clinics, remodelers, med spas, chiropractors and pet care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121714);--ink:light-dark(#1b2420,#ece8e2);--soft:light-dark(#55605a,#b3b8b2);--teal:#0B7A68;--pine:light-dark(#1d3a30,#0f211b);--rock:light-dark(#a6492a,#e08a63);--sand:light-dark(#f7f1ea,#1b211d);--line:light-dark(#e7dccf,#2c3530);--snow:#f6f4f0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--pine);color:var(--snow)}
+header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-block:16px}
+.logo{font:700 24px Outfit,sans-serif;text-decoration:none;color:var(--snow)}
+.logo span{color:#e8926b}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+nav a{text-decoration:none;color:#dfe6e0}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:8px;background:var(--teal);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #e8926b;outline-offset:2px}
+.btn:hover{background:#086656}
+.hero .btn,header .btn{background:var(--snow);color:#1d3a30}
+.hero .btn:hover,header .btn:hover{background:#fff}
+.hero{background:#08453b url(hero.webp) center 35%/cover no-repeat;color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,44,36,.93) 0%,rgba(11,122,104,.70) 48%,rgba(11,122,104,.08) 100%)}
+.hero .wrap{position:relative;padding-block:96px 140px}
+.hero h1{font-size:clamp(38px,6vw,60px);max-width:780px}
+.hero p{font-size:19px;max-width:640px;color:var(--snow);margin:20px 0 30px}
+.hero h1,.hero p{text-shadow:0 1px 12px rgba(0,0,0,.35)}
+@media(max-width:700px){.hero::before{background:rgba(20,44,36,.82)}}
+section{padding-block:72px}
+h2{font-size:clamp(30px,4vw,40px)}
+.lead{color:var(--soft);font-size:18px;max-width:680px;margin:12px 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.card{background:var(--sand);border:1px solid var(--line);border-radius:10px;padding:24px}
+.card h3{font-size:22px;margin-bottom:6px}
+.card p{margin:0;color:var(--soft)}
+.card.new{background:var(--bg);border:2px solid var(--rock)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--rock);margin-bottom:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;counter-reset:s}
+.step{border-top:3px solid var(--rock);padding-top:18px}
+.step b{display:block;font:700 22px Outfit,sans-serif;margin-bottom:6px}
+.step p{margin:0;color:var(--soft)}
+.band{background:var(--pine);color:var(--snow)}
+.band .wrap{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+.band .copy{flex:1 1 360px}
+.band .copy p{color:#dfe6e0;font-size:18px}
+form{flex:1 1 380px;background:var(--bg);color:var(--ink);border-radius:10px;padding:24px;display:grid;gap:14px}
+label{display:grid;gap:4px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border:1px solid light-dark(#cfc3b5,#3a443e);border-radius:8px;background:var(--bg);color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.note{font-size:14px;color:var(--soft);margin:0}
+#sent{display:none;font-weight:600;color:var(--teal);margin:0}
+footer{padding-block:32px;color:var(--soft);font-size:14px;background:var(--sand);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="#top">Peak<span>Leads</span></a>
+<nav aria-label="Main">
+<a href="#who">Who we help</a>
+<a href="#how">How it works</a>
+<a class="btn" href="#contact">Get a free ad review</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<h1>We run the ads. You run the business.</h1>
+<p>You didn't open your doors to spend your days figuring out Facebook ads. Peak Leads handles the strategy, the creative, and the targeting — you just answer the phone.</p>
+<a class="btn" href="#contact">Get a free ad review</a>
+</div>
+</section>
+
+<section id="who">
+<div class="wrap">
+<h2>Built for owner-run local businesses</h2>
+<p class="lead">We work with independent businesses, not chains, where one good customer is worth $1,000 or more over time.</p>
+<div class="grid">
+<article class="card new"><span class="tag">Now booking for spring</span><h3>Real estate agents</h3><p>Buyer and seller leads from Facebook and Instagram, sent to a page that captures home value requests and showing inquiries.</p></article>
+<article class="card"><h3>Veterinary clinics</h3><p>New-client campaigns written by someone who spent 19 years as a lead certified vet tech and speaks your clients' language.</p></article>
+<article class="card"><h3>Remodelers and contractors</h3><p>Ads that fill your estimate calendar with homeowners ready to start a project.</p></article>
+<article class="card"><h3>Med spas and aesthetics</h3><p>Booked consultations for your highest-value treatments.</p></article>
+<article class="card"><h3>Chiropractic and sports medicine</h3><p>New patients from your own neighborhood, with the follow-up built in.</p></article>
+<article class="card"><h3>Pet boarding and training</h3><p>Fill your kennels and classes before the busy season starts.</p></article>
+</div>
+</div>
+</section>
+
+<section id="how" style="background:var(--sand)">
+<div class="wrap">
+<h2>How it works</h2>
+<p class="lead">Three steps, and you stay in charge of your budget the whole time.</p>
+<div class="steps">
+<div class="step"><b>1. Free ad review</b><p>We look at your market, your offer and anything you've run before, then show you where the leads should come from.</p></div>
+<div class="step"><b>2. We build and launch</b><p>Strategy, ad creative, targeting and the page people land on. You approve everything before it goes live.</p></div>
+<div class="step"><b>3. You answer the phone</b><p>We watch the numbers, trim what doesn't work and send you a plain-language report every month.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="band">
+<div class="wrap">
+<div class="copy">
+<h2>Get your free ad review</h2>
+<p>Tell us a little about your business and we'll get back to you within one business day.</p>
+</div>
+<form id="f" novalidate>
+<div class="two">
+<label>Your name<input id="nm" name="name" autocomplete="name" required></label>
+<label>Business name<input id="biz" name="business" autocomplete="organization" required></label>
+</div>
+<div class="two">
+<label>Email<input id="em" name="email" type="email" autocomplete="email" required></label>
+<label>Phone<input id="ph" name="phone" type="tel" autocomplete="tel"></label>
+</div>
+<label>Type of business<select id="kind" name="type"><option>Real estate agent</option><option>Veterinary clinic</option><option>Remodeler or contractor</option><option>Med spa</option><option>Chiropractic or sports medicine</option><option>Pet boarding or training</option><option>Something else</option></select></label>
+<label>Anything we should know?<textarea id="msg" name="message" rows="3"></textarea></label>
+<button class="btn" type="submit">Request my free review</button>
+<p id="sent" role="status">Thanks. We'll be in touch within one business day.</p>
+<p class="note">This form isn't connected yet. Set up a form service before the site goes live.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span>© 2027 Peak Leads, a service of NW Global LLC</span>
+<span>Pikes Peak region, Colorado · Serving local businesses nationwide</span>
+</div>
+</footer>
+<script>
+{
+const f=document.getElementById('f');
+f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;document.getElementById('sent').style.display='block';f.reset()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
